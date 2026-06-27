@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container">
+        <div class="card">
+            <div class="imgBox">
+                <img src="img/nissan-gtr-2975651_1920.jpg" alt="">
+            </div>
+            <div class=content>
+                <h2>Card One</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Debitis dignissimos aperiam doloribus provident?
+                    Saepe quia fugiat dolores nulla harum ex ipsum veniam?
+                    Adipisci nesciunt dolorem esse incidunt exercitationem sint tenetur.
+                </p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="imgBox">
+                <img src="img/nissan-gtr-2975651_1920.jpg" alt="">
+            </div>
+            <div class=content>
+                <h2>Card Two</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Debitis dignissimos aperiam doloribus provident?
+                    Saepe quia fugiat dolores nulla harum ex ipsum veniam?
+                    Adipisci nesciunt dolorem esse incidunt exercitationem sint tenetur.
+                </p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="imgBox">
+                <img src="img/nissan-gtr-2975651_1920.jpg" alt="">
+            </div>
+            <div class=content>
+                <h2>Card Threee</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Debitis dignissimos aperiam doloribus provident?
+                    Saepe quia fugiat dolores nulla harum ex ipsum veniam?
+                    Adipisci nesciunt dolorem esse incidunt exercitationem sint tenetur.
+                </p>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript" src="vanilla-tilt.js"></script>
+    <script type="text/javascript">
+        VanillaTilt.init(document.querySelectorAll(".card"), {
+            max: 25,
+            speed: 400,
+            glare: true,  
+            "max-glare":1,
+        });
+        
+        //It also supports NodeList
+        VanillaTilt.init(document.querySelectorAll(".your-element"));
+    </script>
+</body>
+</html>
